@@ -1,17 +1,10 @@
-# Unit 4.1 Menu Template
+# NucleoBox — Group 49 Games Console
+A games console built on the STM32 Nucleo-L476RG board featuring 3 games developed by Group 49
 
-A collaborative game development framework for your Unit 4 Group Project, demonstrating how multiple students can implement their own games within a shared menu system and game loop architecture.
-
-## Overview
-
-This project provides:
-- **Centralized Menu System**: Navigate between 3 independent games
-- **Simple Game Loop**: INPUT → UPDATE → RENDER pattern
-- **Shared Resources**: LCD display, joystick input, buzzer, PWM LED
-- **Student Friendly**: Each student works in their own game folder
-- **No Merge Conflicts**: Shared code stays in `shared/`, each game in its own folder
-
-## Project Structure
+## Games
+- **Game 1: Space Shooter** — Mohammad
+- **Game 2: The Maze Game** — Abid  
+- **Game 3: Wrong Way!** — Sameer Ahmed
 
 ```
 MenuTest/
